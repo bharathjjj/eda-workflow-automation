@@ -1,0 +1,4 @@
+run_id,stage,status,duration_seconds
+run-001,verification,pass,4.2
+run-001,simulation,pass,9.5
+run-002,verification,pass,4.8
